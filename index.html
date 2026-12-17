@@ -16,14 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Caveat:wght@500;700&family=Noto+Sans+JP:wght@900&family=Inter:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Caveat:wght@500;700&family=Noto+Sans+JP:wght@900&family=Inter:wght@400;600;800&display=swap"></noscript>
-/* kalendaryo: hindi na lalampas sa screen, humahaba ang kahon kapag maraming task */
-.wrap{overflow-x:clip;max-width:100%}
-.cal-wrap,.cal{max-width:100%;min-width:0}
-.grid{grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:minmax(88px,auto)}
-.cell{min-width:0;display:block;height:auto;aspect-ratio:auto !important;overflow:visible}
-.cell .ttl{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:break-word;line-height:1.05}
-.cell .tl,.cell .tl i{min-width:0;display:block;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
-  
+
   <style>
   :root{
     --ink:#111; --night:#0b1630; --red:#d7261e; --orange:#f08a24; --blue:#1f4fa3; --yellow:#ffd23f; --green:#1f9d55; --muted:#5b5b5b;
@@ -414,11 +407,14 @@
   .fw-laps li span:last-child{color:var(--muted)}
   .hidden{display:none !important}
   @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
-/* kalendaryo: humahaba ang hilera kapag maraming task */
-.grid{grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:minmax(88px,auto);align-items:stretch}
-.cell{display:block;height:auto;min-height:88px;aspect-ratio:auto !important;overflow:visible}
-.cell .tl{display:block}
-.cell .tl i{display:block;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+/* kalendaryo: hindi na lalampas sa screen, humahaba ang kahon kapag maraming task */
+.wrap{overflow-x:clip;max-width:100%}
+.cal-wrap,.cal{max-width:100%;min-width:0}
+.grid{grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:minmax(88px,auto)}
+.cell{min-width:0;display:block;height:auto;aspect-ratio:auto !important;overflow:visible}
+.cell .ttl{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:break-word;line-height:1.05}
+.cell .tl,.cell .tl i{min-width:0;display:block;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+  
 </style>
 </head>
 <body>
